@@ -1,0 +1,31 @@
+h1 {
+  border-style: double;
+  font-style: italic;
+  background-color: #ffcc66;
+  visibility: visible;
+  display: inline;
+}
+h3 {
+  font-weight: bold;
+  font-style: italic;
+  text-decoration: underline;
+  color: black;
+  background-color: #ffcc66;
+  position: static;
+  float: none;
+}
+h4 {
+  background-color: #ffff99;
+  text-decoration: underline overline;
+  font-style: italic;
+  display: inline;
+}
+footer {
+  font-weight: normal;
+  background-color: #ccffff;
+  display: inline;
+  color: #3366ff;
+}
+.cabecera {
+  background-color: #99ffff;
+}
